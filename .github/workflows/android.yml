@@ -15,8 +15,6 @@ on:
     paths:
       - "android/**"
       - ".github/workflows/android.yml"
-  schedule:
-    - cron: "0 4 * * *"
   workflow_dispatch:
 
 permissions:
